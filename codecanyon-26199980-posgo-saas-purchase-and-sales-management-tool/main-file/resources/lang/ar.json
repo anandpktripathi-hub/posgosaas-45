@@ -1,0 +1,13 @@
+{
+  "key": "هذا يوم رائع!",
+  "nested": {
+    "key": "كيف حالك؟"
+  },
+  "interpolated": "طاب يومك، {{name}}!",
+  "pluralKey_zero": "هذه أمثلة جميلة.",
+  "pluralKey_one": "هذا مثال جميل.",
+  "pluralKey_two": "هذه أمثلة جميلة.",
+  "pluralKey_few": "هذه أمثلة جميلة.",
+  "pluralKey_many": "هذه أمثلة جميلة.",
+  "pluralKey_other": "هذه أمثلة جميلة."
+}
